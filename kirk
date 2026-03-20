@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Homepage</title>
+
+<link rel="icon" type="image/x-icon" href="spcsci.png">
+
+<style>
+	
+	body {
+  font-family: Times new roman;
+  margin: 0
+}
+
+.topnav {
+  position: relative;
+  overflow: hidden;
+  background-color: #083185;
+  height: 70px;
+}
+
+.topnav-centered a img {
+  display: block;
+  margin: auto;
+  height: 70px;
+  transform-origin: center; 
+}
+
+.topnav-centered a img:hover {
+  animation: rotateLogo 2s linear infinite;
+}
+
+.topnav a {
+  float: left;
+  color: #083185;
+  text-align: center;
+  padding: 25px 30px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color: none;
+  color: #00091c;
+  text-shadow: 0px 0px 10px white;
+}
+
+.topnav a.active {
+  background-color: #083185;
+  color: white;
+}
+
+.topnav-centered a {
+  float: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.topnav-right {
+  float: right;
+}
+
+ @media screen and (max-width: 600px) {
+
+  .topnav a, .topnav-right {
+    float: none;
+    display: block;
+  }
+  
+  .topnav-centered a {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+  }
+}
+
+
+
+
+ 
+.tab {
+  float: left;
+  border: 0px solid black;
+  background-color: #1f2d4a;
+  width: 15%;
+   min-height: 100vh;
+}
+
+ 
+.tab button {
+  display: block;
+  background-color: inherit;
+  color: black;
+  padding: 16px 10px;
+  width: 100%;
+  border: none;
+  outline: none;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 17px;
+}
+
+ 
+.tab button:hover {
+  background-color: #5172b5;
+}
+
+ 
+.tab button.active {
+  background-color: #061a42;
+}
+
+ 
+.tabcontent {
+  float: left;
+  padding: 40px;
+  border: 0px solid #ccc;
+  width: 79.80%;
+  border-left: transparent;
+  min-height: 100vh;
+  background-color: #071221;
+  display: none;
+}
+
+.tabcontent p {
+  color: #e6e6e6;
+  text-align: justify;
+  line-height: 1.7;
+  font-size: 20px;
+  max-width: 850px;
+  margin-bottom: 20px
+  
+}
+
+.tabcontent h3 {
+  color: white;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropbtn {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  background-color: #1f2d4a;
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+.dropdown-content {
+  max-height: 0;
+  overflow: hidden;
+  background-color: #2f4573;
+  transition: max-height 0.4s ease, opacity 0.4s ease;
+  opacity: 0;
+}
+
+.dropdown-content.show {
+  max-height: 500px;
+  opacity: 1;
+}
+
+.dropdown-content button {
+  width: 100%;
+  border: none;
+  padding: 12px;
+  background: none;
+  color: white;
+  cursor: pointer;
+  transform: translateY(-5px);
+  transition: background 0.3s, transform 0.3s;
+}
+
+.dropdown:hover .dropdown-content button {
+  transform: translateY(0);
+}
+
+.dropdown-content button:hover {
+  background-color: #5172b5;
+}
+
+.misha {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.misha img {
+  width: 350px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.nami {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.nami img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.pulptenks {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.pulptenks img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.millie {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.millie img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.sill {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.sill img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.yulang {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.yulang img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.willis {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.willis img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+}
+
+.menad {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.menad img {
+  width: 550px;
+  height: auto;
+  border-radius: 5px;
+}
+
+@keyframes rotateLogo {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+</style>
+</head>
+<body>
+
+
+ <div class="topnav">
+
+  <div class="topnav-centered">
+    <a href="homepage.tle.html" class="active">
+	<img src="spcsci.png" alt="Home">
+	</a>
+  </div>
+  
+  <a href="admission.tle.html">ADMISSION</a>
+  <a href="facilities.tle.html">FACILITIES</a>
+  
+  <div class="topnav-right">
+    <a href="contact.tle.html">CONTACT US</a>
+    <a href="aboutus.tle.html">ABOUT US</a>
+  </div>
+  </div>
+	
+	
+<div style="padding-left:16px">
+</div>
+
+
+	 
+<div class="tab">
+
+	<div class="dropdown">
+<button class="dropbtn" onclick="toggleDropdown(this)">CHAPTER 1 ▼</button>
+    <div class="dropdown-content">
+      <button onclick="openChapter(event, 'Chapter1A')" id="defaultOpen">1.1 Growth of the Internet</button>
+      <button onclick="openChapter(event, 'Chapter1B')">1.2 Operational Paradigm</button>
+	  <button onclick="openChapter(event, 'Chapter1C')">1.3 Proposed Website</button>
+      <button onclick="openChapter(event, 'Chapter1D')">1.4 Adaptation of Proposed Website</button>
+      <button onclick="openChapter(event, 'Chapter1E')">1.5 Objective of Website</button>
+      <button onclick="openChapter(event, 'Chapter1F')">1.6 Scope and Limitations of the Website</button>
+   </div>
+  </div>
+ 
+	<div class="dropdown">
+<button class="dropbtn" onclick="toggleDropdown(this)">CHAPTER 2 ▼</button>
+    <div class="dropdown-content">
+      <button onclick="openChapter(event, 'Chapter2A')">2.1 Computing Environment</button>
+      <button onclick="openChapter(event, 'Chapter2B')">2.2 Organizational Chart</button>
+      <button onclick="openChapter(event, 'Chapter2C')">2.3 Facilities</button>
+   </div>
+  </div>
+
+	<div class="dropdown">
+<button class="dropbtn" onclick="toggleDropdown(this)">CHAPTER 3 ▼</button>
+    <div class="dropdown-content">
+      <button onclick="openChapter(event, 'Chapter3A')">3.1 </button>
+      <button onclick="openChapter(event, 'Chapter3B')">3.2 </button>
+      <button onclick="openChapter(event, 'Chapter3C')">3.3 </button>
+   </div>
+  </div>
+
+
+</div>
+
+
+<div id="Chapter1" class="tabcontent">
+  <h3>CHAPTER 1</h3>
+  <p>Shimamura, why aren't you answering me!? Do you hate me that much? Hey, Shimamura... please..! answer me..!</p>
+</div>
+
+<div id="Chapter1A" class="tabcontent">
+  <h2>1.1 Growth of the Internet</h2>
+  
+	<div class="misha">
+	<p>The Internet is defined as the worldwide interconnection of computer
+networks that enables communication and information exchange. It has a big
+impact on how students and teachers interact, especially when it comes to the
+advancement of educational technology in the context of the Fourth Industrial
+Revolution. At first, government research and laboratory connections were the
+main uses of the Internet. It was only available to about 16 million people in 1995.
+But in just a few decades, it grew quickly and developed into a potent worldwide
+platform that fundamentally changed daily life, business operations, education,
+and communication. The Internet offers an international or "globalized" reach
+that is unmatched by any other communication medium. For millions of people,
+whether at home, at school, or at work, it is now their main source of information.
+Students now have access to cutting-edge technologies like machine learning,
+artificial intelligence, and other online resources thanks to the Internet. New
+technologies are now easier for students to adopt and incorporate into their
+learning processes. Many actively contribute to the expansion of the technology
+sector by taking part in open-source projects, blogging about their experiences,
+and participating in online communities. The adoption of new technologies by
+students has a significant impact on how these resources are used in the
+classroom. A learning ecosystem where information is freely shared is created by
+their interactions with educators.</p>
+
+	
+	</div>
+	
+	<p>As a result, students are better able to comprehend technological
+advancements and close the gap between theoretical knowledge and real-world
+application. These elements work together to create an atmosphere that
+guarantees ongoing innovation in many facets of life and speeds up technological
+advancement.</p>
+
+</div>
+
+<div id="Chapter1B" class="tabcontent">
+  <h2>1.2 Operational Paradigm</h2>
+  <p>The underlying set of ideas, principles, and beliefs that direct the
+conduct of a scientific investigation is known as an operational paradigm. It
+acts as the framework that guides all aspects of the research process, including
+gathering, analyzing, and interpreting data (Merriam-Webster). </p>
+
+<img src="IPO.png">
+</div>
+
+<div id="Chapter1C" class="tabcontent">
+  <h3>1.3 Proposed Website</h3>
+  <p>To engage in website planning, first, you must think of how you can be able
+to help an individual as well as offering a guaranteed user-friendly-like experience.
+When planning a website, it is given a thought of committed thoroughness for an
+ensured reliability and authenticity. Through our website, students and teachers can
+easily vocalize and express their well-versed beliefs and opinions about school-related
+topics that can assist to improve academic performance. Through this,
+students shall be able to obtain answers for their academic-related inquiries. During
+website-creation, the researchers hope for well-contribution towards communication
+between educators and learners, as to getting to express their concerns.</p>
+</div>
+
+<div id="Chapter1D" class="tabcontent">
+  <h2>1.4 Adaptation of Proposed Website</h2>
+  <p>Students of Virgen Milagrosa University Foundation Special Science High
+School are able to find a sense of reliability towards our website during of use; having
+to offer better connections and understanding for all students and teachers.</p>
+</div>
+
+<div id="Chapter1E" class="tabcontent">
+  <h2>1.5 Objective of Website</h2>
+  <p> </p>
+
+</div>
+
+<div id="Chapter1F" class="tabcontent">
+  <h2>1.6 Scope and Limitations of the Website</h2>
+  <p> </p>
+</div>
+
+
+<div id="Chapter2" class="tabcontent">
+  <h2>CHAPTER 2</h2>
+  <p>Tell me, Shimamura, who was that girl you were with that day!? Does she mean something more to you than I am!? Do you not want to be with me, like I always wish to be with you...!? Shimamura.. please tell me you won't leave after everything... Shimamura you're all I can think about.. please be with me and me only I want to be by your side every mattering second I breathe! </p> 
+</div>
+
+<div id="Chapter2A" class="tabcontent">
+  <h2>2.1 Computing Environment</h2>
+  <p> </p>
+  	<img src="C:\Users\My PC\Documents\TLE WEBSITE\TSM.png">
+</div>
+
+<div id="Chapter2B" class="tabcontent">
+  <h2>2.2 Organizational Chart</h2>
+	
+	<h3>Students</h3>
+	<p>Students are responsible for balancing academics with extracurricular
+activities, building social connections, and preparing for future careers. Beyond
+personal growth, they contribute to the community and adapt to challenges, all while
+fostering self-discipline and resilience.</p>
+  
+	<h3>Teachers</h3>
+	<p>Teachers play a crucial role in the educational system by guiding,
+instructing, and mentoring students. Teachers help students develop critical thinking,
+problem-solving skills, and important values like discipline and responsibility, which
+are essential for personal growth and success in life.</p>
+
+	<h3>Principal</h3>
+	<p>The principal is the leader and the manager of a school, responsible for
+overseeing the daily operations and ensuring that the institution runs smoothly. They
+manage the staff, facilitate communication between teachers, students, and parents,
+and make decisions that promote a positive and effective learning environment.</p>
+
+	<h3>Guidance Facilitator</h3>
+	<p>A guidance facilitator is responsible for supporting and guiding students in
+areas such as academic planning, personal development, and career exploration. They
+support students in overcoming obstacles, establishing objectives, and gaining access
+to resources to advance their success and general well-being in the classroom.</p>
+
+	<h3>Librarian</h3>
+	<p>A librarian is responsible for managing the library’s resources, including
+books, digital media, and other educational materials. They help staff and students
+locate information, encourage reading and research skills, and make sure the library’s
+collection is kept up-to-date and structured to facilitate academic success and
+learning.</p>
+
+</div>
+
+<div id="Chapter2C" class="tabcontent">
+  <h2>2.3 Facilities</h2>
+
+	<h3>Classroom</h3>
+
+	<div class="nami"> 
+	
+	<img src="C:\Users\My PC\Documents\TLE WEBSITE\Classroom.jpg" width="682.6" height="512">
+	<p>The classroom is where the students participate in educational activities,
+allowing lessons to be delivered, discussions to take place, and interactions to be
+facilitated. It is not only about gaining academic knowledge but also about
+developing essential life skills such as critical thinking, collaboration, and
+communication.</p>
+	</div>
+	
+	<h3>Computer Laboratory</h3>
+
+	<div class="millie">
+	
+	<img src="C:\Users\My PC\Documents\TLE WEBSITE\ComLab.jpg" width="1024" height="460.5">
+	<p>The computer laboratory is a dedicated space equipped with computers
+and technology resources, designed for students to learn and practice various
+computer-related skills. It allows teachers to assess progress and offer support to
+enhance students’ technical abilities.</p>
+	</div>
+
+	<h3>Faculty Room</h3>
+
+	<div class="sill">
+
+	<img src="C:\Users\My PC\Documents\TLE WEBSITE\Faculty.jpg">
+	<p>The faculty room is used for staff meetings, professional development
+sessions, and administrative work. It offers a comfortable space where teachers can
+recharge and exchange ideas, helping to foster a supportive community among
+educators.</p>
+	</div>
+
+	<h3>Guidance Office</h3>
+	
+	<div class="pulptenks">
+	
+	<img src="C:\Users\My PC\Documents\TLE WEBSITE\Guidance.jpg">	
+	<p>The guidance office is where students go when they get into a fight or they
+have a social problem regarding their peers, friends, family, or anyone around them.</p>
+	</div>
+	
+	<h3>Principal’s Office</h3>
+	
+	<div class="yulang">
+
+	<img src="C:\Users\My PC\Documents\TLE WEBSITE\PrincipalsOffice.jpg">
+	<p>The principal’s office is where the principal manages the overall operation,
+makes important decisions, and oversees academic and disciplinary matters.</p>
+	</div>
+
+	<h3>Secretary Room</h3>
+	
+	<div class="willis">
+	
+	<img src="C:\Users\My PC\Documents\TLE WEBSITE\SecretarysRoom.jpg">
+	<p>The secretary’s room is where the administrative tasks are carried out and
+is often the central point of communication and coordination. It plays a crucial role
+in handling correspondence, maintaining records, and supporting the principal,
+faculty, and staff with various administrative duties.</p>
+	</div>
+
+	<h3>TLE Room</h3>
+
+	<div class="menad">
+	
+	<img src="C:\Users\My PC\Documents\TLE WEBSITE\TLE Room.jpg">
+	<p>The TLE room allows students to gain practical skills in areas like cooking,
+woodworking, sewing, electronics and other vocational subjects.</p>
+	</div>
+
+</div>
+
+
+<div id="Chapter3" class="tabcontent">
+  <h2>CHAPTER 3</h2>
+  <p>Sigh.. What a pain.</p>
+</div>
+
+<div id="Chapter3A" class="tabcontent">
+	<h2>3.1 My Website Development</h2>
+	</div>
+
+	 
+
+<script id="2v7ldu">
+
+function openChapter(evt, chapterName) {
+  var i, tabcontent, tablinks;
+  tabcontent = document.getElementsByClassName("tabcontent");
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+ 
+  tablinks = document.getElementsByClassName("tablinks");
+  for (i = 0; i < tablinks.length; i++) {
+    tablinks[i].className = tablinks[i].className.replace(" active", "");
+  }
+  
+  document.getElementById(chapterName).style.display = "block";
+  evt.currentTarget.className += " active";
+  }
+
+function toggleDropdown(button) {
+  var content = button.nextElementSibling;
+  content.classList.toggle("show");
+}
+
+</script>
+
+</body>
+</html>
